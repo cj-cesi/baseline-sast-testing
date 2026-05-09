@@ -2,10 +2,10 @@
 
 window.onload = function() {
 	function addIcon(el, entity) {
-		var html = el.innerHTML;
+		const html = el.innerHTML;
 		el.innerHTML = '<span style="font-family: \'icomoon\'">' + entity + '</span>' + html;
 	}
-	var icons = {
+	const icons = {
 			'icon-home' : '&#xe000;',
 			'icon-home-2' : '&#xe001;',
 			'icon-home-3' : '&#xe002;',
