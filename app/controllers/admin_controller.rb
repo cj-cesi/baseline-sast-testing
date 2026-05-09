@@ -5,6 +5,8 @@ class AdminController < ApplicationController
   layout false, only: [:get_all_users, :get_user]
 
   def dashboard
+    # This action intentionally renders the default dashboard view without additional logic.
+    # The dashboard template handles all presentation concerns.
   end
 
   def analytics
